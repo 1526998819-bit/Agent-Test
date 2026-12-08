@@ -12,6 +12,7 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "dotenv": "^18.0.10",
     "electron": "^45.6.1",
     "openai": "^7.69.0"
   }
