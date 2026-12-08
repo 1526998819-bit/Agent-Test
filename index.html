@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>我的AI桌面助手</title>
+    <style>
+        body { font-family: sans-serif; background: #f0f2f5; padding: 20px; display: flex; flex-direction: column; height: 90vh; box-sizing: border-box; }
+        #chat-box { flex: 1; overflow-y: auto; background: white; border-radius: 8px; padding: 15px; margin-bottom: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .user-msg { text-align: right; margin: 10px 0; }
+        .user-msg span { background: #0084ff; color: white; padding: 8px 12px; border-radius: 8px; display: inline-block; max-width: 70%; text-align: left;}
+        .ai-msg { text-align: left; margin: 10px 0; }
+        .ai-msg span { background: #e4e6eb; color: black; padding: 8px 12px; border-radius: 8px; display: inline-block; max-width: 70%; white-space: pre-wrap; }
+        #input-area { display: flex; }
+        #user-input { flex: 1; padding: 12px; border-radius: 8px; border: 1px solid #ccc; outline: none; font-size: 16px;}
+        button { padding: 0 20px; margin-left: 10px; background: #0084ff; color: white; border: none; border-radius: 8px; cursor: pointer; font-size: 16px;}
+        button:hover { background: #006bce; }
+    </style>
+</head>
+<body>
+    <div id="chat-box"></div>
+    <div id="input-area">
+        <input type="text" id="user-input" placeholder="输入你想问的内容..." autocomplete="off"/>
+        <button id="send-btn">发送</button>
+    </div>
+    <script src="renderer.js"></script>
+</body>
+</html>
