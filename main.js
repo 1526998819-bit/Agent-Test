@@ -12,6 +12,7 @@ function getWeather(city){ return `${city}的天气是25度，晴，体感20度`
 function getCry(animal){ return animal.includes("狗") ? "汪汪" : "嗷呜"; }
 function getColor(vegetable){ return `${vegetable}的颜色是绿色`;}
 
+//测试新版本提交
 
 const tools = [
     {
