@@ -13,7 +13,12 @@ function getCry(animal){ return animal.includes("狗") ? "汪汪" : "嗷呜"; }
 function getColor(vegetable){ return `${vegetable}的颜色是绿色`;}
 
 //测试新版本提交
+
 //测试拉取代码
+
+/*远程仓库更改测试拉取代码
+此处为远程修改*/
+
 
 const tools = [
     {
